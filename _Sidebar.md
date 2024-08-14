@@ -1,5 +1,5 @@
 - [[Home]]
 - [[Deployment]]
 - [[Examples]]
-    - [[Local]]
+    - [[Locally]]
     - [[Github Actions]]
