@@ -2,4 +2,4 @@
 - [[Deployment]]
 - [[Examples]]
     - [[Local]]
-    - [[Github Action]]
+    - [[Github Actions]]
